@@ -21,6 +21,7 @@
   "homepage": "https://github.com/lolhanan17-gif/test#readme",
   "dependencies": {
     "express": "^5.2.1",
+    "tmi.js": "^1.8.5",
     "ws": "^8.21.0"
   }
 }
